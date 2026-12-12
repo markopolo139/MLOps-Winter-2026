@@ -1,0 +1,110 @@
+[
+  {
+    "id": "q01",
+    "question_type": "simple_lookup",
+    "question": "What is the purpose of the Vulkan extension VK_HUAWEI_hdr_vivid, and which HDR standard does it reference?",
+    "reference_answer": "VK_HUAWEI_hdr_vivid allows applications to assign HDR Vivid (T/UWA 005.1-2022) metadata to swapchains; HDR Vivid is an HDR standard released by UWA (UHD World Association) that defines tone mapping from metadata for display consistency.",
+    "source_docs": ["VK_HUAWEI_hdr_vivid"]
+  },
+  {
+    "id": "q02",
+    "question_type": "simple_lookup",
+    "question": "In VK_QCOM_tile_memory_heap, what memory heap property bit denotes a tile memory heap, and which struct contains the queueSubmitBoundary field?",
+    "reference_answer": "A tile memory heap is denoted by VK_MEMORY_HEAP_TILE_MEMORY_BIT_QCOM, and the queueSubmitBoundary field is in VkPhysicalDeviceTileMemoryHeapPropertiesQCOM.",
+    "source_docs": ["VK_QCOM_tile_memory_heap"]
+  },
+  {
+    "id": "q03",
+    "question_type": "multi_hop",
+    "question": "Which Vulkan extension deprecates VK_NV_displacement_micromap, what is that replacement extension's extension number, and who is listed as its contact?",
+    "reference_answer": "VK_NV_displacement_micromap is deprecated by VK_NV_cluster_acceleration_structure, which has extension number 570 and contact Vikram Kushwaha @vkushwaha.",
+    "source_docs": ["VK_NV_displacement_micromap", "VK_NV_cluster_acceleration_structure"]
+  },
+  {
+    "id": "q04",
+    "question_type": "multi_hop",
+    "question": "Which EXT extension does VK_VALVE_fragment_density_map_layered depend on (excluding Vulkan core and KHR extensions), and what are that EXT extension's extension number and contact person?",
+    "reference_answer": "VK_VALVE_fragment_density_map_layered depends on VK_EXT_fragment_density_map, which has extension number 219 and contact Matthew Netsch @mnetsch.",
+    "source_docs": ["VK_VALVE_fragment_density_map_layered", "VK_EXT_fragment_density_map"]
+  },
+  {
+    "id": "q05",
+    "question_type": "multi_hop",
+    "question": "Which extension does VK_QCOM_data_graph_model directly depend on, and how many commands does that dependency extension introduce?",
+    "reference_answer": "VK_QCOM_data_graph_model directly depends on VK_ARM_data_graph (extension number 508), which introduces 11 commands.",
+    "source_docs": ["VK_QCOM_data_graph_model", "VK_ARM_data_graph"]
+  },
+  {
+    "id": "q06",
+    "question_type": "exact_match",
+    "question": "Which Vulkan extension has extension number 608, who is its author/vendor, and what command does it introduce to begin shader instrumentation?",
+    "reference_answer": "Extension number 608 is VK_ARM_shader_instrumentation, authored by ARM, which introduces vkCmdBeginShaderInstrumentationARM.",
+    "source_docs": ["VK_ARM_shader_instrumentation"]
+  },
+  {
+    "id": "q07",
+    "question_type": "exact_match",
+    "question": "Which Vulkan extension introduces the struct VkPhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE, what is its extension number, and who is its contact?",
+    "reference_answer": "VkPhysicalDeviceShaderMixedFloatDotProductFeaturesVALVE is introduced by VK_VALVE_shader_mixed_float_dot_product, which has extension number 674 and contact Georg Lehmann @DadSchoorse.",
+    "source_docs": ["VK_VALVE_shader_mixed_float_dot_product"]
+  },
+  {
+    "id": "q08",
+    "question_type": "exact_match",
+    "question": "Which Vulkan extension introduces the command vkCmdBindTileMemoryQCOM, and what is its extension number?",
+    "reference_answer": "vkCmdBindTileMemoryQCOM is introduced by VK_QCOM_tile_memory_heap, which has extension number 548.",
+    "source_docs": ["VK_QCOM_tile_memory_heap"]
+  },
+  {
+    "id": "q09",
+    "question_type": "aggregation",
+    "question": "How many extensions starting with the prefix VK_VALVE_ exist in this Vulkan Extensions Registry database? List all of their exact extension names.",
+    "reference_answer": "There are 6 extensions starting with VK_VALVE_: VK_VALVE_buffer_device_address_allocation_alignment, VK_VALVE_descriptor_set_host_mapping, VK_VALVE_fragment_density_map_layered, VK_VALVE_mutable_descriptor_type, VK_VALVE_shader_mixed_float_dot_product, and VK_VALVE_video_encode_rgb_conversion.",
+    "source_docs": [
+      "VK_VALVE_buffer_device_address_allocation_alignment",
+      "VK_VALVE_descriptor_set_host_mapping",
+      "VK_VALVE_fragment_density_map_layered",
+      "VK_VALVE_mutable_descriptor_type",
+      "VK_VALVE_shader_mixed_float_dot_product",
+      "VK_VALVE_video_encode_rgb_conversion"
+    ]
+  },
+  {
+    "id": "q10",
+    "question_type": "aggregation",
+    "question": "How many extensions starting with the prefix VK_ARM_ exist in this Vulkan Extensions Registry database? List all of their exact extension names.",
+    "reference_answer": "There are 16 extensions starting with VK_ARM_: VK_ARM_cooperative_matrix_layouts, VK_ARM_data_graph, VK_ARM_data_graph_instruction_set_tosa, VK_ARM_data_graph_neural_accelerator_statistics, VK_ARM_data_graph_optical_flow, VK_ARM_format_pack, VK_ARM_performance_counters_by_region, VK_ARM_pipeline_opacity_micromap, VK_ARM_rasterization_order_attachment_access, VK_ARM_render_pass_striped, VK_ARM_scheduling_controls, VK_ARM_shader_core_builtins, VK_ARM_shader_core_properties, VK_ARM_shader_instrumentation, VK_ARM_tensor_controls, and VK_ARM_tensors.",
+    "source_docs": [
+      "VK_ARM_cooperative_matrix_layouts",
+      "VK_ARM_data_graph",
+      "VK_ARM_data_graph_instruction_set_tosa",
+      "VK_ARM_data_graph_neural_accelerator_statistics",
+      "VK_ARM_data_graph_optical_flow",
+      "VK_ARM_format_pack",
+      "VK_ARM_performance_counters_by_region",
+      "VK_ARM_pipeline_opacity_micromap",
+      "VK_ARM_rasterization_order_attachment_access",
+      "VK_ARM_render_pass_striped",
+      "VK_ARM_scheduling_controls",
+      "VK_ARM_shader_core_builtins",
+      "VK_ARM_shader_core_properties",
+      "VK_ARM_shader_instrumentation",
+      "VK_ARM_tensor_controls",
+      "VK_ARM_tensors"
+    ]
+  },
+  {
+    "id": "q11",
+    "question_type": "not_in_source",
+    "question": "What is the extension number and contact person for the Vulkan extension VK_KHR_neural_radiance_cache?",
+    "reference_answer": "VK_KHR_neural_radiance_cache is not present in the Vulkan Extensions Registry database.",
+    "source_docs": []
+  },
+  {
+    "id": "q12",
+    "question_type": "not_in_source",
+    "question": "Which Vulkan extension introduces the struct VkPhysicalDeviceHolographicDisplayFeaturesEXT, and what does it do?",
+    "reference_answer": "VkPhysicalDeviceHolographicDisplayFeaturesEXT is not present in the Vulkan Extensions Registry database.",
+    "source_docs": []
+  }
+]

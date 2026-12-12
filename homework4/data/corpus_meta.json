@@ -1,0 +1,10 @@
+{
+  "source": "KhronosGroup/Vulkan-Docs (appendices/VK_*.adoc + xml/vk.xml)",
+  "source_url": "https://github.com/KhronosGroup/Vulkan-Docs/archive/refs/heads/main.tar.gz",
+  "license": "Apache-2.0",
+  "downloaded_at_utc": "2026-12-12T17:07:33.351505+00:00",
+  "total_documents": 495,
+  "total_words": 186095,
+  "total_chars": 1683337,
+  "avg_words_per_doc": 375.9
+}

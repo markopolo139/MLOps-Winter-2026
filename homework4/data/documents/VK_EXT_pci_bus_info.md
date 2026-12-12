@@ -1,0 +1,53 @@
+# VK_EXT_pci_bus_info
+
+## Registry Metadata
+- **Extension Name:** VK_EXT_pci_bus_info
+- **Extension Number:** 213
+- **Type:** device
+- **Author / Vendor:** EXT
+- **Contact:** Matthaeus G. Chajdas @anteru
+- **Platform:** cross-platform
+- **Depends On:** VK_KHR_get_physical_device_properties2,VK_VERSION_1_1
+- **Promoted To:** None
+- **Deprecated By:** None
+- **Obsoleted By:** None
+- **Provisional:** No
+- **Ratified:** vulkan,vulkansc
+- **Introduced Types / Structs (1):** VkPhysicalDevicePCIBusInfoPropertiesEXT
+- **Introduced Commands (0):** None
+- **Introduced Enums / Constants (3):** VK_EXT_PCI_BUS_INFO_SPEC_VERSION, VK_EXT_PCI_BUS_INFO_EXTENSION_NAME, VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PCI_BUS_INFO_PROPERTIES_EXT
+
+## Specification Notes
+
+### Other Extension Metadata
+
+*Last Modified Date*::
+    2018-12-10
+*IP Status*::
+    No known IP claims.
+*Contributors*::
+  - Matthaeus G. Chajdas, AMD
+  - Daniel Rakos, AMD
+
+### Description
+
+This extension adds a new query to obtain PCI bus information about a
+physical device.
+
+Not all physical devices have PCI bus information, either due to the device
+not being connected to the system through a PCI interface or due to platform
+specific restrictions and policies.
+Thus this extension is only expected to be supported by physical devices
+which can provide the information.
+
+As a consequence, applications should always check for the presence of the
+extension string for each individual physical device for which they intend
+to issue the new query for and should not have any assumptions about the
+availability of the extension on any given platform.
+
+### Version History
+
+  * Revision 2, 2018-12-10 (Daniel Rakos)
+  ** Changed all members of the new structure to have the uint32_t type
+  * Revision 1, 2018-10-11 (Daniel Rakos)
+  ** Initial revision
